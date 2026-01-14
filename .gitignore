@@ -17,4 +17,4 @@ __pycache__/
 
 # Data files and vector store
 #data/
-#vectorstore/
+vectorstore/
