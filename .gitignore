@@ -16,5 +16,5 @@ __pycache__/
 .idea/
 
 # Data files and vector store
-data/
-vectorstore/
+#data/
+#vectorstore/
